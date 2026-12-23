@@ -1001,7 +1001,7 @@ form.addEventListener('submit',async function(e){
   errorMsg.style.display='none';
 
   // Set dynamic subject
-  document.getElementById('form-subject').value=`New enquiry: ${topic} — NexaMind Labs`;
+  document.getElementById('form-subject').value=`New enquiry: ${topicVal} — NexaMind Labs`;
 
   // Loading state
   submitBtn.disabled=true;
@@ -1024,10 +1024,10 @@ form.addEventListener('submit',async function(e){
 
     // 2. Save to Supabase (permanent record)
     const{error:dbErr}=await db.from('contact_enquiries').insert({
-      full_name:name,
-      email:email,
-      enquiry_topic:topic,
-      message:message
+      full_name:nameVal,
+      email:emailVal,
+      enquiry_topic:topicVal,
+      message:messageVal
     });
     if(dbErr) console.warn('Supabase save failed (non-critical):',dbErr.message);
 
