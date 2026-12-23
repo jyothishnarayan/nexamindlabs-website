@@ -329,7 +329,7 @@ footer{background:#070e24;padding:3rem 2rem 2rem;text-align:center}
 
     <div class="enrol-form-wrap">
       <div class="form-msg" id="enrol-success">✓ Enrolment received! We'll contact you within 24 hours with next steps.</div>
-      <div class="form-msg" id="enrol-error" style="display:none">Something went wrong. Please email us directly at info@nexamindlabs.com</div>
+      <div class="form-msg" id="enrol-error" style="display:none">Something went wrong. Please email us directly at contact@nexamindlabs.com</div>
 
       <form id="enrol-form">
         <!-- Common fields -->
@@ -493,7 +493,7 @@ footer{background:#070e24;padding:3rem 2rem 2rem;text-align:center}
     <a href="/">Home</a>
     <a href="/#services">Services</a>
     <a href="/blog.html">Blog</a>
-    <a href="mailto:info@nexamindlabs.com">info@nexamindlabs.com</a>
+    <a href="mailto:contact@nexamindlabs.com">contact@nexamindlabs.com</a>
   </div>
   <p class="ft-copy">© 2026 NexaMind Labs. All rights reserved.</p>
 </footer>
@@ -625,7 +625,7 @@ document.getElementById('enrol-form').addEventListener('submit', async function(
 
   } catch (err) {
     console.error(err);
-    errorMsg.textContent = 'Something went wrong. Please email info@nexamindlabs.com';
+    errorMsg.textContent = 'Something went wrong. Please email contact@nexamindlabs.com';
     errorMsg.className = 'form-msg msg-error';
     submitBtn.disabled = false;
     submitBtn.textContent = currentTrack === 'pro'

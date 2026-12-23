@@ -3,8 +3,8 @@ title: Build a Ready-to-Use AI-Powered Project Management Tool from Scratch
 date: 2026-08-24T09:00:00.000Z
 author: Jyothish Narayan
 category: AI
+image: https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200&q=80
 summary: A step-by-step developer guide to building a full-stack AI-powered project management tool — with natural language task creation, smart prioritisation, deadline estimation, and a clean React frontend backed by Supabase and FastAPI.
-image: thumb-ai-pm-tool.png
 ---
 
 Project management tools are everywhere. But most of them treat AI as a marketing badge — a thin layer of autocomplete on top of a glorified spreadsheet. In this post, we're building something different: a PM tool where AI is woven into the core workflow. Tasks get created from plain English. Priorities are scored automatically. Deadlines are estimated from historical patterns. And the whole thing is yours to own, deploy, and extend.
@@ -948,4 +948,4 @@ This is a solid foundation. Once this is running, the natural extensions are:
 
 **Meeting notes → tasks** — paste meeting notes, get a list of action items as structured tasks, assigned and prioritised, in one click.
 
-The full source code for this project is available to fork and extend. Drop a message at [info@nexamindlabs.com](mailto:info@nexamindlabs.com) if you'd like us to build or customise this for your team.
+The full source code for this project is available to fork and extend. Drop a message at [contact@nexamindlabs.com](mailto:contact@nexamindlabs.com) if you'd like us to build or customise this for your team.

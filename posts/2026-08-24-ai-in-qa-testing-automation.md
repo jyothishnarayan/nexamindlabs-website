@@ -4,7 +4,7 @@ date: 2026-08-24T11:00:00.000Z
 author: Jyothish Narayan
 category: AI
 summary: A practical guide for QA engineers and developers on integrating AI into testing workflows — from generating test cases automatically to building self-healing automation scripts that adapt when the UI changes.
-image: thumb-ai-qa.png
+image: https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200&q=80
 ---
 
 Manual testing is slow. Traditional automation is brittle — change one CSS class and half your test suite breaks. AI changes both of those equations fundamentally. In this guide we'll walk through how to bring AI into your QA workflow practically, starting from day one with no major tooling overhaul required.
@@ -507,4 +507,4 @@ The best QA engineers using AI today treat it as a junior assistant that needs r
 
 ---
 
-If you're building AI-powered QA tooling or want help integrating these patterns into your team's workflow, [reach out to NexaMind Labs](mailto:info@nexamindlabs.com) — this is one of our core consulting areas.
+If you're building AI-powered QA tooling or want help integrating these patterns into your team's workflow, [reach out to NexaMind Labs](mailto:contact@nexamindlabs.com) — this is one of our core consulting areas.
